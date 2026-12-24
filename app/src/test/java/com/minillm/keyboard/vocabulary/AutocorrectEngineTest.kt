@@ -39,7 +39,7 @@ class AutocorrectEngineTest {
     @Test
     fun transpositionUsesDictionary() {
         assertEquals("friend", AutocorrectEngine.autoCorrectEnglish("freind", english))
-        assertEquals("from", AutocorrectEngine.autoCorrectEnglish("from", english))
+        assertNull(AutocorrectEngine.autoCorrectEnglish("from", english))
         assertNull(AutocorrectEngine.autoCorrectEnglish("form", english))
         assertNull(AutocorrectEngine.autoCorrectEnglish("world", english))
     }

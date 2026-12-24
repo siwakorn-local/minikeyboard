@@ -16,7 +16,7 @@ object AutocorrectEngine {
         "fo" to "of", "ot" to "to", "thier" to "their", "recieve" to "receive", "beleive" to "believe",
         "seperate" to "separate", "definately" to "definitely", "occured" to "occurred",
         "untill" to "until", "wich" to "which", "becuase" to "because", "beacuse" to "because",
-        "freind" to "friend", "wierd" to "weird", "acheive" to "achieve", "tommorow" to "tomorrow",
+        "wierd" to "weird", "acheive" to "achieve", "tommorow" to "tomorrow",
         "tommorrow" to "tomorrow", "alot" to "a lot", "dont" to "don't", "cant" to "can't",
         "wont" to "won't", "im" to "I'm", "ive" to "I've", "doesnt" to "doesn't", "didnt" to "didn't",
         "isnt" to "isn't", "wasnt" to "wasn't", "werent" to "weren't", "couldnt" to "couldn't",

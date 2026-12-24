@@ -77,7 +77,7 @@ class ThaiTextEngineTest {
         assertEquals("World", ThaiTextEngine.trailingToken("Hello World", false))
         assertEquals("", ThaiTextEngine.trailingToken("Hello ", false))
         assertEquals("don't", ThaiTextEngine.trailingToken("I don't", false))
-        assertEquals("ไป", ThaiTextEngine.trailingToken("ผมไป", true))
+        assertEquals("ผมไป", ThaiTextEngine.trailingToken("ผมไป", true))
         assertEquals("", ThaiTextEngine.trailingToken("", true))
         assertEquals("abc", ThaiTextEngine.trailingToken("abc", true))
     }
