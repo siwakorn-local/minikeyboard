@@ -16,7 +16,7 @@ import android.view.ViewGroup
 import android.view.WindowInsets
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputConnection
-import android.view.inputmethod.InputMethodService
+import android.inputmethodservice.InputMethodService
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import com.minillm.keyboard.data.ClipboardRepository
